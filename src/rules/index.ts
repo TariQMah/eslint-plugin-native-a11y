@@ -40,7 +40,7 @@ export const rules = {
   'has-valid-accessibility-value': hasValidAccessibilityValue,
   'has-valid-aria-props': hasValidAriaProps,
   'has-valid-important-for-accessibility': hasValidImportantForAccessibility,
-    'image-has-name': imageHasName,
+  'image-has-name': imageHasName,
   'no-disabled-font-scaling': noDisabledFontScaling,
   'no-hint-repeats-label': noHintRepeatsLabel,
   'no-nested-touchables': noNestedTouchables,
